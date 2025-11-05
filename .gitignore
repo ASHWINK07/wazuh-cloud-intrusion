@@ -1,0 +1,7 @@
+logs/
+results/
+*.pem
+*.key
+*.crt
+*.env
+*.tar.gz
